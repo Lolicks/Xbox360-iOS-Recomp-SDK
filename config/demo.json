@@ -1,1 +1,1 @@
-{"base":"0x20000","text":"build/guest.bin","format":"raw-ppc-be"}
+{"base":"0x120000","text":"build/guest.bin","format":"raw-ppc-be"}

@@ -79,9 +79,9 @@ def lift(data, base, out):
 }
 }
 extern "C" int guest_demo() {
-    sdk::Runtime rt(0x30000,32);
+    sdk::Runtime rt(0x130000,32);
     sdk::Cpu c{};
-    c.r[4] = 0x30000;
+    c.r[4] = 0x130000;
     sdk::run_guest(rt,c);
     return int(c.r[3]);
 }
