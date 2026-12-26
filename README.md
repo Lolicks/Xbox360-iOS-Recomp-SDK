@@ -1,6 +1,6 @@
 # Xbox360-iOS-Recomp-SDK
 
-Экспериментальная инфраструктура для статической трансляции PowerPC в C++ и сборки приложения iOS ARM64 без JIT. [Сборки и артефакты](../../actions) · [Независимый аудит](docs/audit.md) · [Инструменты](docs/tools.md)
+Экспериментальная инфраструктура для статической трансляции PowerPC в C++ и сборки приложения iOS ARM64 без JIT. [Проверенная сборка](docs/results.md) · [GitHub Actions](https://github.com/Lolicks/Xbox360-iOS-Recomp-SDK/actions) · [Независимый аудит](docs/audit.md) · [Инструменты](docs/tools.md)
 
 ## Первый запуск
 
