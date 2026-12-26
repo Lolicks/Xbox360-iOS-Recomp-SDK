@@ -1,0 +1,74 @@
+{
+  "rexglue-sdk": {
+    "repo": "rexglue/rexglue-sdk",
+    "commit": "f46d2b821c3339c5c00bf5f486ef08365a8a5042",
+    "license": "BSD-3-Clause",
+    "tag": "v0.16.0"
+  },
+  "XenonRecomp": {
+    "repo": "hedge-dev/XenonRecomp",
+    "commit": "ddd128bcca99fe8bfbb99bea583c972351fa6ace",
+    "license": "MIT"
+  },
+  "XenosRecomp": {
+    "repo": "hedge-dev/XenosRecomp",
+    "commit": "70a084c2392378818a4da4086e8e3420b4c3ea8d",
+    "license": "MIT"
+  },
+  "xenia": {
+    "repo": "xenia-project/xenia",
+    "commit": "95a5c3ee250f80c3b9d139658649d9ffb6db3eec",
+    "license": "BSD-3-Clause"
+  },
+  "ghidra": {
+    "repo": "NationalSecurityAgency/ghidra",
+    "commit": "8ca9077040cc43cd790babcfccf19475622a3e9a",
+    "license": "Apache-2.0",
+    "tag": "Ghidra_12.2_build"
+  },
+  "llvm-project": {
+    "repo": "llvm/llvm-project",
+    "commit": "9b8fbbe26435fbbd14109ad848db29c56b2e97c7",
+    "license": "Apache-2.0 WITH LLVM-exception + per-file notices"
+  },
+  "MoltenVK": {
+    "repo": "KhronosGroup/MoltenVK",
+    "commit": "5189f8de86ec365860f63bf1da736815cfaea5cd",
+    "license": "Apache-2.0"
+  },
+  "SPIRV-Cross": {
+    "repo": "KhronosGroup/SPIRV-Cross",
+    "commit": "41c2648c7d1d45b9c97922af2f6ad75e26802c29",
+    "license": "Apache-2.0"
+  },
+  "SPIRV-Tools": {
+    "repo": "KhronosGroup/SPIRV-Tools",
+    "commit": "8d1dab26c05c1074957935926f234ebc7f70c0f2",
+    "license": "Apache-2.0"
+  },
+  "glslang": {
+    "repo": "KhronosGroup/glslang",
+    "commit": "9ca251cdc6cc97f1e464eae7f2a5bf152ca0bcb6",
+    "license": "mixed, see LICENSE.txt"
+  },
+  "DirectXShaderCompiler": {
+    "repo": "microsoft/DirectXShaderCompiler",
+    "commit": "9c9779de3d7a60f9ff6bf7e3fdc566dd32de8956",
+    "license": "UIUC + Microsoft and third-party notices"
+  },
+  "capstone": {
+    "repo": "capstone-engine/capstone",
+    "commit": "cf1f176d7f873e4aff7652afdeea7293c0740ca3",
+    "license": "BSD-3-Clause + per-file notices"
+  },
+  "keystone": {
+    "repo": "keystone-engine/keystone",
+    "commit": "0d9567f08c0c23e8f604b2cad3d49450c93cfb40",
+    "license": "GPL-2.0"
+  },
+  "unicorn": {
+    "repo": "unicorn-engine/unicorn",
+    "commit": "7c5db94191defc1e04a4f66f4eb1220903cba837",
+    "license": "GPL-2.0"
+  }
+}
